@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#080e1b">
+<title>VerifyDesk — Wallet Asset Review</title>
+<meta name="description" content="Independent read-only wallet asset review for BNB Smart Chain.">
+<style>
+:root{--bg:#080e19;--panel:#111c2d;--panel2:#121f31;--line:#283448;--muted:#a0aec2;--teal:#36cbb8;--teal2:#26b7a6;--white:#f2f5fa;--blue:#2864ee}
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--bg)}body{margin:0;background:radial-gradient(ellipse at 15% 23%,rgba(15,105,99,.18),transparent 33%),linear-gradient(180deg,#080e1b,#0b1425 52%,#080e1b);color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.5;overflow-x:hidden}a{color:var(--teal);text-decoration:underline;text-underline-offset:3px}.container{width:min(100% - 52px,1040px);margin-inline:auto}.topbar{border-bottom:1px solid rgba(130,153,183,.2);background:rgba(7,13,24,.92);position:relative}.topbar-inner{min-height:144px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:22px;min-width:0}.brand-mark{width:78px;height:78px;flex:none;border:2px solid rgba(50,208,189,.4);border-radius:22px;background:rgba(38,196,177,.1);display:grid;place-items:center;color:var(--teal);box-shadow:inset 0 0 0 1px rgba(50,208,189,.04)}.brand-mark svg{width:47px;height:47px}.brand-title{font-size:31px;letter-spacing:-1.1px;font-weight:780;line-height:1.1}.secure{display:flex;align-items:center;gap:14px;color:#b8c5d9;font-size:16px;letter-spacing:1.6px;font-weight:750;white-space:nowrap}.dot{width:13px;height:13px;background:var(--teal);border-radius:50%;display:inline-block;box-shadow:0 0 22px rgba(50,208,189,.48);animation:pulse 2.2s infinite}.hero{padding:94px 0 48px;text-align:center}.eyebrow{color:var(--teal);font-size:16px;font-weight:850;letter-spacing:3px;text-transform:uppercase}.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.13;letter-spacing:-3px;margin:30px auto 52px;max-width:760px;font-weight:820}.hero h1 span{display:block;color:var(--teal);margin-top:22px}.lead{font-size:clamp(19px,2.5vw,29px);line-height:1.8;color:var(--muted);max-width:870px;margin:0 auto 68px}.benefits{list-style:none;padding:0;margin:0 auto 76px;max-width:650px;text-align:left;display:grid;gap:24px}.benefits li{display:flex;align-items:baseline;gap:22px;color:#c2cede;font-size:21px}.num{color:var(--teal);font-weight:850;letter-spacing:1px}.verify-card,.feature-card,.transfer-card,.history-card{border:1px solid var(--line);border-radius:36px;background:linear-gradient(145deg,rgba(20,33,53,.98),rgba(12,21,36,.98));box-shadow:0 20px 55px rgba(0,0,0,.16)}.verify-card{padding:38px 40px 42px;text-align:center;max-width:850px;margin:0 auto}.card-top{display:flex;align-items:center;justify-content:space-between;gap:16px;text-align:left;color:#8191ac;font-size:16px;font-weight:850;letter-spacing:2px}.ready{display:flex;align-items:center;gap:12px;color:var(--teal);font-size:18px;letter-spacing:1.5px}.shield-large{width:110px;height:110px;border-radius:30px;border:2px solid rgba(50,208,189,.28);background:rgba(50,208,189,.1);display:grid;place-items:center;margin:76px auto 38px;color:var(--teal)}.shield-large svg{width:62px;height:62px}.verify-card h2{font-size:clamp(28px,4vw,38px);line-height:1.25;margin:0 auto 26px;max-width:560px;letter-spacing:-.7px}.verify-card p{font-size:clamp(18px,2.4vw,25px);line-height:1.4;color:var(--muted);max-width:650px;margin:0 auto 42px}.primary{display:inline-flex;justify-content:center;align-items:center;gap:18px;min-height:88px;padding:0 36px;border:0;border-radius:18px;background:linear-gradient(110deg,#55e2ce,#18bba9);color:#07151a;font-size:25px;font-weight:800;cursor:pointer;box-shadow:0 14px 32px rgba(20,190,171,.16);transition:transform .22s,filter .22s;width:min(100%,470px)}.primary:hover{filter:brightness(1.05);transform:translateY(-2px)}.primary:active{transform:translateY(0)}.primary:disabled{opacity:.65;cursor:wait}.primary svg{width:31px;height:31px;flex:none}.rule{height:1px;background:rgba(139,157,185,.25);margin:64px 0 38px}.detail-list{display:grid;gap:25px;text-align:left;color:#a9b8ce;font-size:21px}.detail-list div{display:flex;align-items:center;gap:20px}.detail-list svg{width:34px;height:34px;flex:none;color:#aabbd2}.terms{margin:28px 0 0;color:#7f90aa;font-size:18px}.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin:92px auto 0;border-top:1px solid var(--line);border-left:1px solid var(--line)}.metric{min-height:170px;padding:34px 22px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}.metric strong{font-size:27px;line-height:1.3}.metric span{margin-top:12px;color:#71819b;letter-spacing:1.8px;font-size:16px}.section{padding:120px 0 0;text-align:center}.section .eyebrow{margin-bottom:25px}.section h2{font-size:clamp(34px,5.3vw,51px);line-height:1.22;letter-spacing:-1.8px;margin:0 auto 28px;max-width:820px}.section>p{font-size:clamp(19px,2.5vw,28px);line-height:1.8;color:var(--muted);max-width:920px;margin:0 auto 58px}.feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;text-align:center}.feature-card{padding:50px 38px;min-height:390px}.feature-card.wide{grid-column:1/-1;min-height:350px}.feature-icon{color:var(--teal);margin:0 auto 16px}.feature-icon svg{width:42px;height:42px}.feature-label{color:var(--teal);font-weight:850;letter-spacing:2px;font-size:17px;text-transform:uppercase}.feature-card h3{font-size:30px;line-height:1.3;margin:28px 0 22px}.feature-card p{font-size:21px;line-height:1.8;color:var(--muted);margin:0}.bars{display:grid;gap:18px;margin-top:36px}.bars i{display:block;height:10px;border-radius:20px;background:linear-gradient(90deg,#32d0bd,#2864ee)}.bars i:nth-child(1){width:100%}.bars i:nth-child(2){width:69%;opacity:.7}.bars i:nth-child(3){width:39%;opacity:.45}.steps{display:grid;margin-top:52px}.step{padding:48px 0 64px;border-bottom:1px solid var(--line);position:relative}.step:last-child{border-bottom:0}.step .feature-icon{margin-bottom:24px}.step-num{position:absolute;left:0;top:70px;color:var(--teal);font-size:20px;font-weight:850}.step h3{font-size:31px;margin:0 0 20px}.step p{font-size:21px;color:var(--muted);line-height:1.8;max-width:790px;margin:0 auto}.identity{padding-bottom:0}.identity-note{display:flex;align-items:flex-start;justify-content:center;gap:12px;font-size:22px;line-height:1.5;margin:60px auto 0;max-width:800px}.identity-note svg{width:32px;height:32px;flex:none}.transfer-card{margin:160px auto 0;padding:44px 46px 48px;max-width:850px;text-align:center}.transfer-card h2{font-size:34px;line-height:1.3;margin:0 0 30px}.transfer-card p{font-size:26px;line-height:1.8;color:var(--muted);margin:0 auto 30px;max-width:700px}.read-only-note{border:1px solid rgba(50,208,189,.24);background:rgba(50,208,189,.06);border-radius:16px;padding:18px 20px;color:#a8c8ca;font-size:17px;line-height:1.6}.history-card{margin:160px auto 0;padding:42px 46px;max-width:850px;text-align:center}.history-head{display:flex;align-items:center;justify-content:space-between;gap:20px}.history-head h2{font-size:34px;line-height:1.25;margin:0}.status-pill{border:1px solid rgba(50,208,189,.3);color:var(--teal);padding:15px 26px;border-radius:40px;font-weight:850;letter-spacing:1.4px}.history-card p{font-size:25px;line-height:1.8;color:var(--muted);margin:30px auto 36px}.history-card a{font-size:18px}.footer{margin-top:160px;border-top:1px solid var(--line);background:#050a12;padding:64px 0 42px}.footer-brand{display:flex;align-items:center;justify-content:center;gap:22px;text-align:left}.footer-brand .brand-mark{width:70px;height:70px}.footer-brand strong{display:block;font-size:27px}.footer-brand p{margin:4px 0 0;color:#8190a8;font-size:19px}.footer-links{display:flex;justify-content:center;gap:40px;flex-wrap:wrap;margin:45px 0}.footer-grid{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:35px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:25px}.footer-grid label{display:block;color:#7d8da8;letter-spacing:2px;font-weight:850;margin-bottom:12px}.footer-grid div{font-size:20px;color:#b9c5d7}.disclaimer{text-align:center;color:#77869f;font-size:17px;line-height:1.7;margin:32px auto 0;max-width:820px}.copyright{text-align:center;color:#77869f;font-size:16px;margin-top:22px}.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#14243a;border:1px solid #31415b;border-radius:14px;padding:14px 20px;color:#eaf2ff;box-shadow:0 12px 32px #0008;transition:.25s;z-index:1000;max-width:calc(100% - 28px);text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}.balance-overlay{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.78);backdrop-filter:blur(7px)}.balance-overlay[aria-hidden="false"]{display:flex}.balance-modal{width:min(100%,600px);border:1px solid var(--line);border-radius:28px;padding:28px;background:#101b2d;box-shadow:0 25px 80px #0009;text-align:center;animation:pop .28s ease both}.balance-modal h2{font-size:30px;margin:0 0 10px}.balance-sub{color:var(--muted);margin:0 0 26px}.balance-box{text-align:left;padding:22px;border:1px solid var(--line);background:#0a1220;border-radius:18px}.balance-label{font-size:14px;letter-spacing:1.5px;text-transform:uppercase;color:#8798b2}.balance-value{font-size:32px;font-weight:800;word-break:break-word;margin-top:8px}.balance-time,.balance-date{color:#b1c0d5;margin-top:12px}.balance-close{margin-top:22px;border:0;border-radius:14px;padding:16px 25px;background:var(--teal);font-size:18px;font-weight:800;width:100%;cursor:pointer}.balance-close-top{float:right;border:1px solid var(--line);background:#152239;color:#dce6f5;border-radius:10px;padding:8px 12px;cursor:pointer}.balance-box small{display:block;color:#8fa0b8;margin-top:14px;line-height:1.5}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.65;transform:scale(.9)}}@keyframes pop{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}.hero>*{animation:rise .55s both}.hero>*:nth-child(2){animation-delay:.05s}.hero>*:nth-child(3){animation-delay:.1s}.verify-card{animation:rise .65s .12s both}.feature-card{transition:transform .25s,border-color .25s}.feature-card:hover{transform:translateY(-4px);border-color:#36516b}
+@media(min-width:800px){.stats-row{display:grid;grid-template-columns:repeat(4,1fr)}}
+@media(max-width:700px){.container{width:calc(100% - 52px)}.topbar-inner{min-height:146px}.brand{gap:22px}.brand-mark{width:78px;height:78px}.brand-title{font-size:30px}.secure{font-size:15px;letter-spacing:1.2px;gap:12px}.hero{padding-top:94px}.hero h1{font-size:clamp(42px,8vw,58px);letter-spacing:-2.3px;margin:30px auto 52px}.lead{font-size:21px;line-height:1.8;margin-bottom:70px}.benefits{gap:25px;margin-bottom:78px}.benefits li{font-size:21px}.verify-card{padding:38px 38px 42px;border-radius:36px}.shield-large{margin-top:76px}.verify-card p{font-size:24px}.primary{min-height:88px;font-size:24px}.rule{margin:64px 0 38px}.detail-list{font-size:21px}.metrics{margin-top:92px}.metric{min-height:170px}.metric strong{font-size:27px}.section{padding-top:120px}.section h2{font-size:clamp(35px,6vw,45px)}.section>p{font-size:24px}.feature-grid{gap:28px}.feature-card{padding:46px 30px;min-height:390px}.feature-card h3{font-size:30px}.feature-card p{font-size:21px}.transfer-card,.history-card{padding:42px 46px}.footer{margin-top:160px}}
+@media(max-width:480px){.container{width:calc(100% - 52px)}.topbar-inner{min-height:146px;gap:10px}.brand{gap:22px}.brand-mark{width:78px;height:78px;border-radius:22px}.brand-mark svg{width:47px;height:47px}.brand-title{font-size:30px;letter-spacing:-1px}.secure{font-size:15px;letter-spacing:1px;gap:12px}.secure .dot{width:13px;height:13px}.hero{padding:94px 0 48px}.eyebrow{font-size:16px;letter-spacing:3px}.hero h1{font-size:clamp(42px,11vw,56px);line-height:1.13;letter-spacing:-2.5px;margin:30px auto 52px}.hero h1 span{margin-top:22px}.lead{font-size:21px;line-height:1.8;margin-bottom:70px}.benefits{gap:25px;margin-bottom:78px}.benefits li{gap:22px;font-size:21px}.verify-card{padding:38px 38px 42px;border-radius:36px}.card-top{font-size:16px;letter-spacing:2px}.ready{font-size:18px;letter-spacing:1.5px}.shield-large{width:110px;height:110px;border-radius:30px;margin:76px auto 38px}.verify-card h2{font-size:34px;margin-bottom:26px}.verify-card p{font-size:24px;line-height:1.4;margin-bottom:42px}.primary{width:100%;min-height:88px;padding:0 22px;gap:18px;border-radius:18px;font-size:24px}.rule{margin:64px 0 38px}.detail-list{gap:25px;font-size:21px}.detail-list svg{width:34px;height:34px}.terms{font-size:18px;margin-top:28px}.metrics{margin-top:92px;grid-template-columns:repeat(2,minmax(0,1fr))}.metric{min-height:170px;padding:30px 14px}.metric strong{font-size:27px}.metric span{font-size:16px;letter-spacing:1.5px}.section{padding-top:120px}.section h2{font-size:37px;letter-spacing:-1.3px}.section>p{font-size:24px;line-height:1.8;margin-bottom:58px}.feature-grid{gap:28px;grid-template-columns:1fr 1fr}.feature-card{padding:42px 20px;min-height:530px;border-radius:30px}.feature-card.wide{grid-column:1/-1;min-height:350px}.feature-card h3{font-size:30px;margin:28px 0 22px}.feature-card p{font-size:21px;line-height:1.8}.feature-label{font-size:17px;letter-spacing:2px}.steps{margin-top:52px}.step{padding:48px 0 64px}.step-num{top:70px;font-size:20px}.step h3{font-size:31px;margin-bottom:20px}.step p{font-size:21px;line-height:1.8}.identity-note{font-size:22px;margin-top:60px;text-align:left}.transfer-card{margin-top:160px;padding:44px 46px 48px;border-radius:30px}.transfer-card h2{font-size:34px}.transfer-card p{font-size:26px;line-height:1.8}.history-card{margin-top:160px;padding:42px 46px;border-radius:30px}.history-head{align-items:center}.history-head h2{font-size:34px}.status-pill{font-size:17px;padding:15px 26px}.history-card p{font-size:25px;line-height:1.8}.footer{margin-top:160px;padding:64px 0 42px}.footer-brand .brand-mark{width:70px;height:70px}.footer-brand strong{font-size:27px}.footer-brand p{font-size:19px}.footer-links{gap:30px;font-size:18px}.footer-grid{grid-template-columns:1fr;gap:25px;padding:35px 0}.footer-grid div{font-size:20px}.disclaimer{font-size:17px}.copyright{font-size:16px}}
+@media(max-width:370px){.container{width:calc(100% - 32px)}.topbar-inner{min-height:112px}.brand{gap:12px}.brand-mark{width:54px;height:54px;border-radius:16px}.brand-mark svg{width:34px;height:34px}.brand-title{font-size:23px}.secure{font-size:10px;letter-spacing:.5px;gap:7px}.secure .dot{width:9px;height:9px}.hero{padding-top:66px}.hero h1{font-size:39px}.lead{font-size:18px;margin-bottom:50px}.benefits li{font-size:18px}.verify-card{padding:28px 20px 30px;border-radius:28px}.card-top{font-size:12px;letter-spacing:1px}.ready{font-size:14px}.shield-large{width:86px;height:86px;margin:50px auto 28px}.verify-card h2{font-size:27px}.verify-card p{font-size:19px}.primary{font-size:19px;min-height:68px}.detail-list{font-size:17px}.detail-list svg{width:27px;height:27px}.terms{font-size:15px}.metric{min-height:130px;padding:20px 8px}.metric strong{font-size:21px}.metric span{font-size:12px}.section{padding-top:90px}.section h2{font-size:30px}.section>p{font-size:19px}.feature-grid{gap:14px}.feature-card{padding:30px 13px;min-height:460px}.feature-card h3{font-size:22px}.feature-card p{font-size:17px}.feature-label{font-size:12px;letter-spacing:1px}.step-num{top:52px;font-size:16px}.step h3{font-size:26px}.step p{font-size:17px}.transfer-card,.history-card{padding:28px 20px;margin-top:100px}.transfer-card h2,.history-head h2{font-size:26px}.transfer-card p,.history-card p{font-size:19px}.status-pill{font-size:12px;padding:10px 13px}.footer{margin-top:100px}.footer-brand .brand-mark{width:54px;height:54px}.footer-brand strong{font-size:22px}.footer-brand p{font-size:14px}.footer-links{gap:16px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Reference-match sizing for mid-width phones/tablets (the supplied screenshot is ~674px wide). */
+@media (min-width:641px) and (max-width:760px){
+  .container{width:calc(100% - 52px)}
+  .verify-card{max-width:none;padding:34px 38px 36px;border-radius:36px}
+  .card-top{font-size:16px;letter-spacing:2px}
+  .ready{font-size:18px;letter-spacing:1.5px}
+  .shield-large{width:110px;height:110px;border-radius:30px;margin:76px auto 38px}
+  .shield-large svg{width:62px;height:62px}
+  .verify-card h2{font-size:34px;line-height:1.25;margin-bottom:26px}
+  .verify-card p{font-size:24px;line-height:1.4;margin-bottom:42px}
+  .primary{width:min(100%,470px);min-height:88px;padding:0 28px;gap:18px;border-radius:18px;font-size:24px}
+  .primary svg{width:31px;height:31px}
+  .rule{margin:64px 0 38px}
+  .detail-list{font-size:21px;gap:25px}
+  .detail-list svg{width:34px;height:34px}
+  .terms{font-size:18px;margin-top:28px}
+  .metrics{margin-top:92px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .metric{min-height:170px;padding:30px 14px}
+  .metric strong{font-size:27px}
+  .metric span{font-size:16px;letter-spacing:1.5px}
+}
+
+
+/* Final compact mobile retouch to match the supplied second reference */
+@media (max-width: 600px) {
+  .container { width: calc(100% - 32px); }
+  .topbar-inner { min-height: 88px; gap: 10px; }
+  .brand { gap: 10px; }
+  .brand-mark { width: 48px; height: 48px; border-radius: 14px; border-width: 1.5px; }
+  .brand-mark svg { width: 29px; height: 29px; }
+  .brand-title { font-size: 22px; letter-spacing: -.65px; }
+  .secure { gap: 6px; font-size: clamp(9px, 2.25vw, 11px); letter-spacing: .65px; }
+  .secure .dot { width: 8px; height: 8px; box-shadow: 0 0 10px rgba(50,208,189,.28); }
+  .hero { padding: 54px 0 28px; }
+  .eyebrow { font-size: 12px; letter-spacing: 1.8px; }
+  .hero h1 { font-size: clamp(32px, 9vw, 43px); letter-spacing: -1.6px; margin: 22px auto 30px; }
+  .hero h1 span { margin-top: 10px; }
+  .lead { font-size: 17px; line-height: 1.65; margin-bottom: 36px; }
+  .benefits { gap: 14px; margin-bottom: 38px; }
+  .benefits li { font-size: 16px; gap: 13px; }
+  .verify-card { width: 100%; padding: 24px 22px 25px; border-radius: 26px; }
+  .card-top { font-size: 11px; letter-spacing: 1.15px; gap: 8px; }
+  .ready { font-size: 12px; letter-spacing: .8px; gap: 7px; }
+  .ready .dot { width: 8px; height: 8px; }
+  .shield-large { width: 72px; height: 72px; border-radius: 21px; margin: 38px auto 24px; }
+  .shield-large svg { width: 41px; height: 41px; }
+  .verify-card h2 { font-size: clamp(23px, 6.2vw, 29px); line-height: 1.22; letter-spacing: -.45px; margin-bottom: 18px; }
+  .verify-card p { font-size: 17px; line-height: 1.5; margin-bottom: 27px; }
+  .primary { width: 100%; min-height: 64px; padding: 0 15px; gap: 12px; border-radius: 14px; font-size: 18px; }
+  .primary svg { width: 24px; height: 24px; }
+  .rule { margin: 32px 0 23px; }
+  .detail-list { gap: 15px; font-size: 15px; }
+  .detail-list div { gap: 12px; }
+  .detail-list svg { width: 25px; height: 25px; }
+  .terms { font-size: 13px; line-height: 1.55; margin-top: 19px; }
+  .metrics { margin-top: 48px; }
+  .metric { min-height: 118px; padding: 20px 10px; }
+  .metric strong { font-size: 19px; }
+  .metric span { font-size: 10px; letter-spacing: 1px; margin-top: 7px; }
+}
+@media (max-width: 370px) {
+  .topbar-inner { min-height: 78px; }
+  .brand-mark { width: 42px; height: 42px; }
+  .brand-mark svg { width: 25px; height: 25px; }
+  .brand-title { font-size: 19px; }
+  .secure { font-size: 8.5px; letter-spacing: .25px; gap: 5px; }
+  .secure .dot { width: 7px; height: 7px; }
+  .verify-card { padding: 21px 17px 22px; }
+  .card-top { font-size: 10px; }
+  .ready { font-size: 11px; }
+  .primary { font-size: 16px; gap: 9px; }
+}
+
+</style>
+
+<style id="realistic-retouch">
+:root{color-scheme:dark}
+body{font-family:Inter,"SF Pro Display","Segoe UI",Roboto,Arial,sans-serif;background:radial-gradient(ellipse at 15% 22%,rgba(24,119,111,.12),transparent 34%),linear-gradient(180deg,#080d17 0%,#0b1423 52%,#080d17 100%);letter-spacing:-.12px}
+.brand-title{font-weight:760;letter-spacing:-.8px}
+.eyebrow,.feature-label,.card-top,.ready{letter-spacing:2px}
+.hero h1,.section h2{letter-spacing:-1.9px;font-weight:780}
+.hero h1 span{color:#36cbb8}
+.lead,.section>p,.verify-card p,.feature-card p,.step p,.transfer-card p,.history-card p{color:#a5b2c5}
+.verify-card,.feature-card,.transfer-card,.history-card{border-color:#283448;background:linear-gradient(145deg,rgba(18,29,46,.98),rgba(12,20,34,.98));box-shadow:0 18px 42px rgba(0,0,0,.13)}
+.brand-mark{border-color:rgba(54,203,184,.36);background:rgba(54,203,184,.075);box-shadow:none}
+.dot{box-shadow:0 0 14px rgba(54,203,184,.25)}
+.primary{background:linear-gradient(110deg,#55d8c5,#28b9a8);box-shadow:0 10px 24px rgba(20,160,145,.13);font-weight:750;letter-spacing:-.2px}
+.primary:hover{filter:brightness(1.035)}
+.bars i{background:linear-gradient(90deg,#36cbb8,#3477d7)}
+.footer{background:#060a12}
+.balance-modal{border-color:#2a394e;background:#111c2d;box-shadow:0 22px 65px rgba(0,0,0,.42)}
+.balance-close{background:linear-gradient(110deg,#55d8c5,#28b9a8);font-weight:750}
+@media(max-width:640px){
+ .container{width:calc(100% - 40px)}
+ .topbar-inner{min-height:112px;gap:14px}
+ .brand-mark{width:62px;height:62px;border-radius:18px}
+ .brand-mark svg{width:38px;height:38px}
+ .brand-title{font-size:27px}
+ .secure{font-size:12px;letter-spacing:1px;gap:9px}
+ .dot{width:10px;height:10px}
+ .hero{padding-top:72px}
+ .hero h1{letter-spacing:-1.3px;margin-bottom:34px}
+ .lead{line-height:1.65;margin-bottom:48px}
+ .verify-card{border-radius:28px;padding:28px 24px 30px}
+ .shield-large{width:88px;height:88px;border-radius:24px;margin:48px auto 28px}
+ .shield-large svg{width:50px;height:50px}
+ .primary{min-height:70px;font-size:21px;border-radius:15px}
+ .rule{margin:42px 0 28px}
+ .detail-list{font-size:17px;gap:18px}
+ .detail-list svg{width:29px;height:29px}
+ .terms{font-size:15px}
+ .metrics{margin-top:64px}
+ .metric{min-height:140px;padding:25px 14px}
+ .metric strong{font-size:22px}
+ .metric span{font-size:12px;letter-spacing:1.2px}
+ .section{padding-top:88px}
+ .feature-grid{gap:18px}
+ .feature-card{padding:34px 22px;min-height:0}
+ .feature-card h3{font-size:24px;margin:22px 0 16px}
+ .feature-card p,.step p{font-size:17px;line-height:1.7}
+ .step{padding:38px 0 46px}
+ .step-num{top:52px;font-size:16px}
+ .step h3{font-size:26px}
+ .identity-note{font-size:17px;margin-top:38px}
+ .transfer-card,.history-card{margin-top:92px;padding:30px 22px;border-radius:26px}
+ .transfer-card h2,.history-head h2{font-size:27px}
+ .transfer-card p,.history-card p{font-size:18px;line-height:1.65}
+ .footer{margin-top:96px;padding:46px 0 32px}
+ .footer-links{gap:22px;margin:32px 0}
+ .footer-grid{grid-template-columns:1fr;gap:20px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
+
+<style id="final-mobile-reference-fix">
+/* Tuned for phone CSS viewports (screenshots are high-DPI, so CSS px must be smaller). */
+@media (max-width: 760px) {
+  .container { width: calc(100% - 32px) !important; }
+  .topbar-inner { min-height: 82px !important; gap: 8px !important; }
+  .brand { gap: 9px !important; }
+  .brand-mark { width: 44px !important; height: 44px !important; border-radius: 13px !important; }
+  .brand-mark svg { width: 27px !important; height: 27px !important; }
+  .brand-title { font-size: 20px !important; letter-spacing: -.55px !important; }
+  .secure { font-size: clamp(8px, 2.15vw, 10px) !important; letter-spacing: .45px !important; gap: 5px !important; }
+  .secure .dot { width: 7px !important; height: 7px !important; }
+  .hero { padding: 48px 0 24px !important; }
+  .eyebrow { font-size: 11px !important; letter-spacing: 1.4px !important; }
+  .hero h1 { font-size: clamp(29px, 8vw, 36px) !important; line-height: 1.12 !important; letter-spacing: -1.25px !important; margin: 20px auto 26px !important; }
+  .hero h1 span { margin-top: 8px !important; }
+  .lead { font-size: 16px !important; line-height: 1.6 !important; margin-bottom: 30px !important; }
+  .benefits { gap: 12px !important; margin-bottom: 32px !important; }
+  .benefits li { font-size: 15px !important; gap: 12px !important; }
+  .verify-card { width: 100% !important; max-width: none !important; padding: 22px 22px 24px !important; border-radius: 26px !important; }
+  .card-top { font-size: 10px !important; letter-spacing: 1.1px !important; gap: 7px !important; }
+  .ready { font-size: 11px !important; letter-spacing: .7px !important; gap: 6px !important; }
+  .ready .dot { width: 7px !important; height: 7px !important; }
+  .shield-large { width: 64px !important; height: 64px !important; border-radius: 19px !important; margin: 34px auto 22px !important; }
+  .shield-large svg { width: 38px !important; height: 38px !important; }
+  .verify-card h2 { font-size: clamp(21px, 5.6vw, 25px) !important; line-height: 1.22 !important; letter-spacing: -.4px !important; margin-bottom: 16px !important; }
+  .verify-card p { font-size: 16px !important; line-height: 1.5 !important; margin-bottom: 25px !important; }
+  .primary { width: 100% !important; min-height: 54px !important; padding: 0 14px !important; gap: 11px !important; border-radius: 13px !important; font-size: 17px !important; }
+  .primary svg { width: 22px !important; height: 22px !important; }
+  .rule { margin: 32px 0 22px !important; }
+  .detail-list { gap: 14px !important; font-size: 15px !important; }
+  .detail-list div { gap: 11px !important; }
+  .detail-list svg { width: 24px !important; height: 24px !important; }
+  .terms { font-size: 12px !important; line-height: 1.55 !important; margin-top: 18px !important; }
+  .metrics { margin-top: 44px !important; grid-template-columns: repeat(2,minmax(0,1fr)) !important; }
+  .metric { min-height: 112px !important; padding: 18px 9px !important; }
+  .metric strong { font-size: 18px !important; }
+  .metric span { font-size: 10px !important; letter-spacing: .8px !important; margin-top: 6px !important; }
+  .section { padding-top: 76px !important; }
+  .section h2 { font-size: 29px !important; letter-spacing: -1px !important; }
+  .section > p { font-size: 17px !important; line-height: 1.65 !important; }
+  .feature-grid { gap: 14px !important; }
+  .feature-card { padding: 28px 16px !important; min-height: 0 !important; }
+  .feature-card h3 { font-size: 22px !important; margin: 18px 0 14px !important; }
+  .feature-card p, .step p { font-size: 16px !important; line-height: 1.65 !important; }
+  .step { padding: 34px 0 42px !important; }
+  .step h3 { font-size: 24px !important; }
+  .step-num { top: 45px !important; font-size: 15px !important; }
+  .transfer-card, .history-card { margin-top: 80px !important; padding: 26px 20px !important; border-radius: 24px !important; }
+  .transfer-card h2, .history-head h2 { font-size: 24px !important; }
+  .transfer-card p, .history-card p { font-size: 17px !important; line-height: 1.6 !important; }
+  .footer { margin-top: 82px !important; padding: 42px 0 30px !important; }
+  .footer-links { gap: 18px !important; margin: 28px 0 !important; }
+  .footer-grid { grid-template-columns: 1fr !important; }
+}
+@media (max-width: 360px) {
+  .container { width: calc(100% - 24px) !important; }
+  .brand-title { font-size: 18px !important; }
+  .brand-mark { width: 39px !important; height: 39px !important; }
+  .secure { font-size: 7.5px !important; letter-spacing: 0 !important; gap: 4px !important; }
+  .card-top { font-size: 9px !important; }
+  .ready { font-size: 10px !important; }
+  .verify-card { padding: 19px 15px 21px !important; }
+  .primary { font-size: 15px !important; gap: 8px !important; }
+}
+</style>
+
+</head>
+<body>
+<header class="topbar"><div class="container topbar-inner"><div class="brand"><div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M24 4 39 10v12c0 10-6.4 17-15 22C15.4 39 9 32 9 22V10L24 4Z" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><path d="m17 24 5 5 10-11" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="brand-title">VerifyDesk</div></div><div class="secure"><span class="dot"></span> SECURE CONNECTION</div></div></header>
+<main>
+<section class="container hero"><div class="eyebrow"><span class="dot" style="margin-right:14px"></span> INDEPENDENT BNB SMART CHAIN TOOL</div><h1>Wallet Asset <span>Review</span></h1><p class="lead">Review and verify supported BEP-20 wallet assets on BNB Smart Chain through a clear, wallet-confirmed flow.</p><ul class="benefits"><li><span class="num">01</span> Wallet-native access</li><li><span class="num">02</span> Clear asset context</li><li><span class="num">03</span> User-confirmed actions</li></ul>
+<div class="verify-card"><div class="card-top"><span>VERIFYDESK ACCESS</span><span class="ready"><span class="dot"></span> READY</span></div><div class="shield-large" aria-hidden="true"><svg viewBox="0 0 64 64" fill="none"><path d="M32 5 52 13v16c0 13-9 22-20 29C21 51 12 42 12 29V13L32 5Z" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/><path d="m23 31 6 6 13-14" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h2>VERIFY YOUR WALLET ASSETS</h2><p>Use Trust Wallet, MetaMask, or another Web3 wallet to review supported assets.</p><button class="primary" id="verifyButton" type="button"><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="3" y="7" width="26" height="18" rx="3" stroke="currentColor" stroke-width="3"/><path d="M4 13h24" stroke="currentColor" stroke-width="3"/></svg><span id="verifyText">Verify Assets</span><svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M5 16h21M17 6l10 10-10 10" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="rule"></div><div class="detail-list"><div><svg viewBox="0 0 32 32" fill="none"><path d="M16 3 27 7v9c0 7-5 11-11 14C10 27 5 23 5 16V7l11-4Z" stroke="currentColor" stroke-width="2.5"/><path d="m11 16 3 3 7-7" stroke="currentColor" stroke-width="2.5"/></svg> Wallet confirmation required</div><div><svg viewBox="0 0 32 32" fill="none"><circle cx="14" cy="14" r="11" stroke="currentColor" stroke-width="2.5"/><path d="M3 14h22M14 3c4 4 5 7 5 11s-1 8-5 11M14 3c-4 4-5 7-5 11s1 8 5 11M23 23l6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg> BNB Smart Chain</div></div><div class="terms">By continuing, you agree to our <a href="#terms">Terms of Service</a>.</div></div>
+<div class="metrics"><div class="metric"><strong>BEP-20</strong><span>SUPPORTED ASSET STANDARD</span></div><div class="metric"><strong>BNB Smart<br>Chain</strong><span>FOCUSED NETWORK</span></div><div class="metric"><strong>Wallet<br>confirmed</strong><span>ACTION MODEL</span></div><div class="metric"><strong>Independent</strong><span>PRODUCT STATUS</span></div></div></section>
+<section class="container section"><div class="eyebrow">BUILT FOR CLARITY</div><h2>A focused workspace for wallet assets</h2><p>Purpose-built interface details keep the review flow clear from connection to confirmation.</p><div class="feature-grid"><article class="feature-card wide"><div class="feature-icon"><svg viewBox="0 0 40 40" fill="none"><rect x="4" y="5" width="32" height="30" rx="3" stroke="currentColor" stroke-width="3"/><path d="M4 13h32M14 13v22" stroke="currentColor" stroke-width="3"/></svg></div><div class="feature-label">01 / ASSET CLARITY</div><h3>Asset information at a glance</h3><p>Supported BEP-20 details stay organized in a clear, readable workspace.</p><div class="bars"><i></i><i></i><i></i></div></article><article class="feature-card"><div class="feature-icon"><svg viewBox="0 0 40 40" fill="none"><rect x="10" y="3" width="20" height="34" rx="3" stroke="currentColor" stroke-width="3"/><path d="m15 20 4 4 7-8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M18 31h4" stroke="currentColor" stroke-width="2.5"/></svg></div><div class="feature-label">02 / MOBILE READY</div><h3>Designed for mobile wallet browsers</h3><p>Responsive controls and touch-friendly spacing keep the experience comfortable on phones and desktop.</p></article><article class="feature-card"><div class="feature-icon"><svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="17" stroke="currentColor" stroke-width="3"/><path d="M3 20h34M20 3c6 6 8 11 8 17s-2 11-8 17M20 3c-6 6-8 11-8 17s2 11 8 17" stroke="currentColor" stroke-width="3"/></svg></div><div class="feature-label">03 / NETWORK FOCUS</div><h3>Focused on BNB Smart Chain</h3><p>Network-specific presentation keeps unrelated chains and exchange-style tools out of the way.</p></article></div></section>
+<section class="container section"><div class="eyebrow">SIMPLE BY DESIGN</div><h2>A clear path from start to decision</h2><p>Each stage has a clear purpose, with the final choice always remaining yours.</p><div class="steps"><article class="step"><span class="step-num">01</span><div class="feature-icon"><svg viewBox="0 0 40 40" fill="none"><rect x="3" y="7" width="34" height="26" rx="3" stroke="currentColor" stroke-width="3"/><path d="M4 15h32" stroke="currentColor" stroke-width="3"/></svg></div><h3>Start</h3><p>Launch the asset review flow from the main VerifyDesk action.</p></article><article class="step"><span class="step-num">02</span><div class="feature-icon"><svg viewBox="0 0 40 40" fill="none"><path d="M4 29 15 18l7 6L36 8M26 8h10v10" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div><h3>Check</h3><p>Read the supported BEP-20 asset details prepared for the current session.</p></article><article class="step"><span class="step-num">03</span><div class="feature-icon"><svg viewBox="0 0 40 40" fill="none"><path d="M20 3 34 9v11c0 8-6 13-14 18C12 33 6 28 6 20V9l14-6Z" stroke="currentColor" stroke-width="3"/><path d="m14 20 4 4 8-9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></div><h3>Decide</h3><p>Review the displayed information and make any wallet decision yourself.</p></article></div></section>
+<section class="container section identity"><div class="eyebrow">INDEPENDENT BY DESIGN</div><h2>A product identity of its own</h2><p>VerifyDesk is an independent application for reviewing wallet assets on BNB Smart Chain. It is designed as a focused product tool, not an exchange, chain portal, or official wallet service.</p><div class="identity-note"><svg viewBox="0 0 32 32" fill="none"><path d="M16 3 27 7v9c0 7-5 11-11 14C10 27 5 23 5 16V7l11-4Z" stroke="currentColor" stroke-width="2.5"/><path d="M16 10v8M16 23h.01" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg><span>Not affiliated with Binance, BNB Chain, Trust Wallet, MetaMask, or Tether.</span></div><div class="steps"><article class="step"><span class="step-num">01</span><h3>Focused scope</h3><p>Built around a clear BNB Smart Chain asset workflow.</p></article><article class="step"><span class="step-num">02</span><h3>Explicit confirmation</h3><p>Your wallet remains the place where transaction requests are reviewed and approved.</p></article><article class="step"><span class="step-num">03</span><h3>Original identity</h3><p>No third-party logos, partnership claims, or official-chain presentation.</p></article></div></section>
+<section class="container transfer-card" id="terms"><h2>Read-only USDT balance review</h2><p>Review the current USDT balance for the connected wallet address. This page does not request token approval or initiate a transfer.</p><div class="read-only-note">For safety, this review only reads public on-chain balance data. It never asks for a seed phrase or private key and does not move assets.</div></section>
+<section class="container history-card"><div class="history-head"><h2>Transaction History</h2><span class="status-pill" id="historyStatus">NOT CONNECTED</span></div><p id="historyText">Transaction history is not available in this read-only review.</p><a href="https://bscscan.com/" target="_blank" rel="noopener noreferrer">Open BscScan</a></section>
+</main>
+<footer class="footer"><div class="container"><div class="footer-brand"><div class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none"><path d="M24 4 39 10v12c0 10-6.4 17-15 22C15.4 39 9 32 9 22V10L24 4Z" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><path d="m17 24 5 5 10-11" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><strong>VerifyDesk</strong><p>Independent wallet tools for BNB Smart Chain.</p></div></div><div class="footer-links"><a href="#privacy">Privacy Policy</a><a href="#terms">Terms of Service</a><a href="mailto:verifydesksupport@gmail.com">Support</a></div><div class="footer-grid"><div><label>NETWORK</label>BNB Smart Chain</div><div><label>ASSET STANDARD</label>BEP-20</div><div><label>EXPERIENCE</label>Wallet confirmed</div></div><p class="disclaimer" id="privacy">VerifyDesk is not affiliated with Binance, BNB Chain, Trust Wallet, MetaMask, or Tether (USDT).</p><p class="copyright">© VerifyDesk. All rights reserved.</p></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div id="balanceOverlay" class="balance-overlay" aria-hidden="true">
+  <div class="balance-modal report-modal" role="dialog" aria-modal="true" aria-labelledby="balanceTitle">
+    <button class="balance-close-top" id="balanceCloseTop" type="button" aria-label="Close report">×</button>
+    <div class="report-success"><span class="report-check">✓</span><div><h2 id="balanceTitle">Verification Complete</h2><p class="balance-sub">Read-only wallet report retrieved from BNB Smart Chain.</p></div><span class="report-status"><i></i> REPORT READY</span></div>
+    <div class="report-heading"><div><h3>Wallet Report</h3><p>Live balance data · BNB Smart Chain</p></div><span class="network-pill">BEP-20 NETWORK</span></div>
+    <div class="report-address"><div><label>WALLET ADDRESS (SHORT FORM)</label><strong id="shortAddress">—</strong><small id="balanceAddress"></small></div><button id="copyReportAddress" type="button" aria-label="Copy wallet address">Copy</button></div>
+    <div class="report-metrics">
+      <div class="report-metric"><span class="metric-icon usdt-icon">₮</span><label>Total USDT</label><strong id="balanceValue">Reading…</strong><small>USDT (BEP-20)</small></div>
+      <div class="report-metric"><span class="metric-icon bnb-icon">◆</span><label>BNB Balance</label><strong id="bnbValue">Reading…</strong><small>Native BNB</small></div>
+      <div class="report-metric"><span class="metric-icon time-icon">◷</span><label>Last Updated</label><strong id="balanceDate">—</strong><small id="balanceTime">—</small></div>
+    </div>
+    <div class="report-details"><h3>Transaction Details</h3>
+      <div class="report-row"><span>Network</span><strong>BNB Smart Chain (BEP-20)</strong></div>
+      <div class="report-row"><span>Wallet Address</span><strong id="fullAddress">—</strong></div>
+      <div class="report-row"><span>USDT Balance</span><strong id="usdtDetail">—</strong></div>
+      <div class="report-row"><span>BNB Balance</span><strong id="bnbDetail">—</strong></div>
+      <div class="report-row"><span>Report Time</span><strong id="reportTimestamp">—</strong></div>
+    </div>
+    <p class="report-readonly">🔒 Read-only report. No token approval, signature, or transfer is requested.</p>
+    <a class="report-explorer" id="bscScanLink" href="https://bscscan.com/" target="_blank" rel="noopener noreferrer">View wallet on BscScan ↗</a>
+    <button class="balance-close" id="balanceClose" type="button">Close Report</button>
+  </div>
+</div>
+<style id="wallet-report-design">
+.balance-overlay{padding:12px!important;background:rgba(2,7,17,.84)!important;backdrop-filter:blur(9px)!important}
+.report-modal{width:min(100%,760px)!important;max-height:calc(100dvh - 24px)!important;overflow:auto!important;text-align:left!important;padding:24px!important;border:1px solid rgba(39,197,192,.38)!important;border-radius:24px!important;background:linear-gradient(150deg,#0b1930 0%,#071120 100%)!important;box-shadow:0 22px 80px #0009,0 0 32px rgba(26,199,185,.08)!important}
+.report-modal .balance-close-top{float:right;border-radius:50%;width:36px;height:36px;padding:0;font-size:25px;line-height:1;color:#b8c8dc;background:#101f34;border-color:#2b3c54}
+.report-success{display:flex;align-items:center;gap:13px;padding:4px 0 20px;border-bottom:1px solid rgba(126,157,192,.18)}
+.report-check{width:43px;height:43px;flex:none;display:grid;place-items:center;border-radius:13px;background:rgba(42,210,190,.13);border:1px solid rgba(42,210,190,.45);color:#36d6c2;font-size:27px;font-weight:800}
+.report-modal .report-success h2{font-size:clamp(20px,3vw,27px);line-height:1.2;margin:0;color:#f2f7ff}
+.report-modal .balance-sub{font-size:13px;line-height:1.4;color:#9eb2cc;margin:5px 0 0}
+.report-status{margin-left:auto;display:flex;align-items:center;gap:7px;color:#42d6c2;border:1px solid rgba(42,210,190,.24);border-radius:30px;padding:8px 10px;font-size:10px;font-weight:800;letter-spacing:.8px;white-space:nowrap}
+.report-status i{width:7px;height:7px;border-radius:50%;background:#35d6c1;display:inline-block}
+.report-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:20px 0 14px}
+.report-heading h3,.report-details h3{font-size:18px;margin:0;color:#e8f2ff}
+.report-heading p{font-size:12px;color:#91a8c5;margin:4px 0 0}
+.network-pill{font-size:10px;letter-spacing:.5px;color:#6be5dd;border:1px solid rgba(20,190,190,.3);border-radius:30px;padding:8px 10px;white-space:nowrap}
+.report-address{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 15px;border:1px solid rgba(27,181,195,.3);border-radius:15px;background:rgba(7,26,45,.72)}
+.report-address label{display:block;font-size:10px;letter-spacing:1px;color:#8da8c8;margin-bottom:5px}
+.report-address strong{display:block;font-size:17px;color:#dff4ff;letter-spacing:.2px}
+.report-address small{display:none}
+.report-address button{border:1px solid #294a66;border-radius:10px;background:#10253b;color:#8ee8f2;padding:8px 10px;font-size:11px;font-weight:700}
+.report-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.report-metric{min-width:0;padding:14px 12px;border:1px solid rgba(74,109,150,.25);border-radius:15px;background:rgba(10,24,43,.72)}
+.metric-icon{width:30px;height:30px;display:grid;place-items:center;border-radius:50%;font-size:20px;font-weight:800;margin-bottom:10px}
+.usdt-icon{background:#08b89e;color:#fff}.bnb-icon{background:#b38d17;color:#fff}.time-icon{border:2px solid #10c9d1;color:#10c9d1}
+.report-metric label{display:block;color:#9eb7d6;font-size:12px;margin-bottom:7px}
+.report-metric strong{display:block;overflow-wrap:anywhere;font-size:clamp(16px,2.2vw,22px);line-height:1.25;color:#f2f7ff}
+.report-metric small{display:block;color:#89a9cc;font-size:11px;margin-top:6px}
+.report-details{margin-top:18px;padding:15px;border:1px solid rgba(74,109,150,.28);border-radius:15px;background:rgba(6,18,34,.72)}
+.report-details h3{font-size:15px;margin-bottom:8px}
+.report-row{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:10px 0;border-bottom:1px solid rgba(106,139,176,.13);font-size:12px}
+.report-row:last-child{border-bottom:0}.report-row span{color:#8fa9c9;flex:none}.report-row strong{color:#d8edff;text-align:right;font-weight:600;overflow-wrap:anywhere}
+.report-readonly{font-size:11px;line-height:1.5;color:#8eabc2;margin:13px 0;padding:10px 12px;border-radius:10px;background:rgba(29,171,156,.07)}
+.report-explorer{display:flex;justify-content:center;align-items:center;text-align:center;padding:13px;border:1px solid #00aead;border-radius:12px;background:rgba(0,163,170,.07);color:#47e1db!important;text-decoration:none;font-size:14px;font-weight:750}
+.report-modal .balance-close{margin-top:10px;min-height:44px;padding:11px;border-radius:12px;background:#17263b!important;border:1px solid #31445e;color:#d7e5f7;font-size:14px}
+@media(max-width:560px){.report-modal{padding:16px!important;border-radius:19px!important}.report-success{gap:9px;padding-bottom:14px}.report-check{width:36px;height:36px;border-radius:11px;font-size:23px}.report-status{font-size:9px;padding:7px 8px}.report-heading{margin-top:15px}.report-heading h3{font-size:16px}.network-pill{font-size:9px;padding:7px}.report-address{padding:12px}.report-address strong{font-size:15px}.report-metrics{gap:7px}.report-metric{padding:11px 8px}.metric-icon{width:27px;height:27px;font-size:17px}.report-metric label{font-size:10px}.report-metric strong{font-size:15px}.report-metric small{font-size:10px}.report-details{padding:12px}.report-row{font-size:11px;gap:8px}.report-row span{max-width:38%}.report-row strong{max-width:62%}}
+@media(max-width:360px){.report-status{display:none}.report-modal .report-success h2{font-size:20px}.report-metrics{grid-template-columns:1fr 1fr}.report-metric:last-child{grid-column:1/-1}.report-row{font-size:10px}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+<script>
+(()=>{
+ const $=id=>document.getElementById(id), button=$('verifyButton'), toast=$('toast'), overlay=$('balanceOverlay');
+ const announce=message=>{toast.textContent=message;toast.classList.add('show');clearTimeout(announce.timer);announce.timer=setTimeout(()=>toast.classList.remove('show'),4200)};
+ const close=()=>{overlay.style.display='none';overlay.setAttribute('aria-hidden','true')};
+ $('balanceClose').addEventListener('click',close);$('balanceCloseTop').addEventListener('click',close);overlay.addEventListener('click',e=>{if(e.target===overlay)close()});
+ $('copyReportAddress').addEventListener('click',async()=>{const address=$('fullAddress').textContent;if(!address||address==='—')return;try{await navigator.clipboard.writeText(address);$('copyReportAddress').textContent='Copied';setTimeout(()=>$('copyReportAddress').textContent='Copy',1400)}catch(e){announce('Copy is unavailable in this browser.')}});
+ const USDT='0x55d398326f99059fF775485246999027B3197955', ABI=['function balanceOf(address) view returns (uint256)','function decimals() view returns (uint8)'], RPC='https://bsc-dataseed.binance.org/';
+ const shortAddress=address=>address.slice(0,6)+'…'+address.slice(-4);
+ const fmt=(n,max=6)=>Number(n).toLocaleString('en-US',{maximumFractionDigits:max});
+ async function showBalance(address){
+   const provider=new ethers.providers.JsonRpcProvider(RPC,{chainId:56,name:'bnb-smart-chain'}), token=new ethers.Contract(USDT,ABI,provider);
+   const [raw,decimals,bnbRaw]=await Promise.all([token.balanceOf(address),token.decimals().catch(()=>18),provider.getBalance(address)]);
+   const usdt=ethers.utils.formatUnits(raw,decimals), bnb=ethers.utils.formatEther(bnbRaw), now=new Date();
+   const date=now.toLocaleDateString('en-IN',{day:'2-digit',month:'short',year:'numeric'}), time=now.toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit',second:'2-digit',hour12:true});
+   $('balanceValue').textContent=fmt(usdt,Math.min(Number(decimals),6))+' USDT';$('bnbValue').textContent=fmt(bnb,8)+' BNB';
+   $('shortAddress').textContent=shortAddress(address);$('balanceAddress').textContent=address;$('fullAddress').textContent=shortAddress(address);
+   $('usdtDetail').textContent=fmt(usdt,Math.min(Number(decimals),6))+' USDT';$('bnbDetail').textContent=fmt(bnb,8)+' BNB';
+   $('balanceDate').textContent=date;$('balanceTime').textContent=time;$('reportTimestamp').textContent=date+' '+time+' (local time)';
+   $('bscScanLink').href='https://bscscan.com/address/'+encodeURIComponent(address);
+   overlay.style.display='flex';overlay.setAttribute('aria-hidden','false');
+   $('historyStatus').textContent='CONNECTED';$('historyText').textContent='Read-only report loaded for '+shortAddress(address)+'. View the public transaction history on BscScan.';
+ }
+ const wait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+ button.addEventListener('click',async()=>{
+   if(!window.ethereum){announce('Open this page in a Web3 wallet browser, or install a wallet to continue.');return}
+   if(!window.ethers){announce('Wallet library could not load. Please check your connection.');return}
+   button.disabled=true;$('verifyText').textContent='Connecting…';
+   try{
+     const accounts=await window.ethereum.request({method:'eth_requestAccounts'});if(!accounts||!accounts[0])throw new Error('No wallet account was selected.');
+     const connectedAddress=accounts[0];$('verifyText').textContent='Preparing report…';announce('Wallet connected. A read-only report will be ready in about 25 seconds.');
+     await wait(25000);
+     const latest=await window.ethereum.request({method:'eth_accounts'});if(!latest||!latest[0]||latest[0].toLowerCase()!==connectedAddress.toLowerCase())throw new Error('Wallet account changed before the report was ready. Please verify again.');
+     $('verifyText').textContent='Reading live balances…';await showBalance(connectedAddress);
+   }catch(err){if(err&&err.code===4001)announce('Connection was cancelled in your wallet.');else announce(err&&err.message?err.message:'Could not read the wallet balance.');}
+   finally{button.disabled=false;$('verifyText').textContent='Verify Assets'}
+ });
+ if(window.ethereum&&window.ethereum.on){window.ethereum.on('accountsChanged',accounts=>{if(!accounts||!accounts[0]){$('historyStatus').textContent='NOT CONNECTED';$('historyText').textContent='Transaction history is not available in this read-only review.';close()}})}
+})();
+</script>
+</body></html>
